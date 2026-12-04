@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07080f">
+<title>Gesture FX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <video id="cam" playsinline muted autoplay></video>
+  <canvas id="fx"></canvas>
+</main>
+
+<header id="top" class="glass">
+  <span class="brand">Gesture FX</span>
+  <span class="pills">
+    <span class="pill" id="status" data-s="off">Kamera mati</span>
+    <span class="pill" id="fps">0 FPS</span>
+  </span>
+</header>
+
+<div id="hud" class="glass"><small>Gesture terdeteksi</small><b id="gName">Menunggu gesture…</b></div>
+<aside id="panel" class="glass" aria-label="Daftar gesture"></aside>
+
+<nav id="bar" class="glass">
+  <button class="btn" id="bCam" title="Nyalakan / matikan kamera"><i>📷</i><span>Kamera</span></button>
+  <button class="btn" id="bSwitch" title="Ganti kamera depan/belakang" disabled><i>🔄</i><span>Ganti</span></button>
+  <button class="btn on" id="bSound" title="Suara"><i>🔊</i><span>Suara</span></button>
+  <button class="btn" id="bFull" title="Layar penuh"><i>🖥️</i><span>Penuh</span></button>
+  <button class="btn" id="bReset" title="Hapus semua efek"><i>✨</i><span>Reset</span></button>
+</nav>
+
+<section id="splash">
+  <div class="glass card">
+    <h1>Gesture FX</h1>
+    <p>Gerakkan tangan di depan kamera, efek muncul otomatis. Video diproses di perangkatmu dan tidak diunggah.</p>
+    <button class="go" id="bStart">Mulai kamera</button>
+    <p id="err" class="err"></p>
+  </div>
+</section>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
